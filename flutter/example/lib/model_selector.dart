@@ -33,6 +33,7 @@ class ModelSelector {
           ModelRegistry.tinyLlama,
         ]
       : [
+          ModelRegistry.bonsai17b_tq2_0,
           ModelRegistry.llama32_1b,
           ModelRegistry.gemma2_2b,
           ModelRegistry.phi35_mini,
@@ -41,7 +42,7 @@ class ModelSelector {
         ];
 
   static Future<ModelSelection> bestLlm([ModelManager? mm]) =>
-      _pick(_llmPriority, fallback: ModelRegistry.llama32_1b, mm: mm);
+      _pick(_llmPriority, fallback: ModelRegistry.bonsai17b_tq2_0, mm: mm);
 
   // ── Vision (VLM + mmproj) ──────────────────────────────────────────────────
 

@@ -783,6 +783,23 @@ class ModelRegistry {
 
   // === Mobile Class Models ===
 
+  /// Ternary Bonsai 1.7B (TQ2_0 tight quantization) — vazad's mycaselog default
+  // ignore: constant_identifier_names
+  static const ModelInfo bonsai17b_tq2_0 = ModelInfo(
+    id: 'bonsai-1.7b.tq2_0_tight',
+    name: 'Ternary Bonsai 1.7B (TQ2_0 tight)',
+    sizeBytes: 429 * 1024 * 1024, // ~429 MB
+    description: 'Ternary-quantized Bonsai 1.7B, fine-tuned for mycaselog',
+    downloadUrl:
+        'https://huggingface.co/vazad/Ternary-Bonsai-1.7B-TQ2_0-tight/resolve/main/bonsai-1.7b.tq2_0_tight.gguf',
+    format: 'GGUF',
+    quantization: 'TQ2_0',
+    parametersB: 1.7,
+    maxContextLength: 4096,
+    capabilities: ['chat', 'instruct'],
+    family: 'bonsai',
+  );
+
   /// Llama 3.2 1B Instruct (Q4_K_M quantization) - Primary model
   static const ModelInfo llama32_1b = ModelInfo(
     id: 'llama-3.2-1b-instruct-q4',
@@ -1085,6 +1102,7 @@ class ModelRegistry {
   /// Get all available text models
   static List<ModelInfo> getAllModels() {
     return [
+      bonsai17b_tq2_0,
       llama31_8b,
       mistral_nemo_12b,
       llama32_1b,

@@ -1,0 +1,6 @@
+7ef6976b218cfce6158165f4c63a094acb70e707
+branch: pr-22836 (STQ1_0 ternary, PR #22836)
+remote: https://github.com/ggml-org/llama.cpp.git (PR by Sherry quantization authors, ACL 2026)
+vendored: 2026-05-17T00:11:04Z
+note: upstream llama.cpp HEAD + open PR #22836 — used to test STQ1_0 format
+      and provide a clean reference against mcl_ternary's Prism-fork base.
